@@ -11,13 +11,19 @@ author_profile: true
 
 {% include base_path %}
 
-## Work in progress
+## Working papers
 
 ***Sacking the sales staff: Weather shocks to labor productivity, complementary input adjustments, and their climate policy implications*** [[Latest version][jmp]] [[World Bank Development Impact blog][jmp_blog]] [[David Dollar Memorial Prize winner 2025][ddp25]]\
 Weather shocks reduce firms' labor productivity. I show that firms react by adjusting complementary inputs (e.g., rented capital or space and non-production personnel). This further decreases overall firm productivity. I use machine learning estimates of the impact of climate change and a structural model to highlight policy implications. Policies that allow adaptation to climate change become more effective due to endogenous input responses.
 
 ***Climate change increases bilateral trade cost*** *(Submitted)* [[Latest version][trade_network_changes]] [[Bank of England Staff Working Paper][trade_network_changes_swp]] [[CESifo Working Paper][trade_network_changes_ifo]] [[Oberlin College Kasper Series Working Paper][trade_network_changes_oberlin]] [[Bank Underground blog][bu_blog]]\
 I show how gravity estimation can be used to estimate the impact of decade to decade climate change on trade cost. I find that it has increased them, driven by its impact on maritime trade. I then use the Eaton-Kortum model to show that ignoring this impacts leads to about a nine percent underestimate of the overall welfare effect of climate change. My methodology is easy to embed in any gravity-based trade model used in a climate context.
+
+## Publications
+
+Bensch, G., Grimm, M., Huppertz, M., Langbein, J., & Peters, J. (2017). Are promotion programs needed to establish off-grid solar energy markets? Evidence from rural Burkina Faso. *Renewable & Sustainable Energy Reviews, 90*, 1060-1068. doi: [10.1016/j.rser.2017.11.003][bghlp2017]
+
+## Selected work in progress
 
 ***Understanding climate adaptation from movers***\
 I show how international and domestic immigration shapes climate damage functions. This highlights that we can learn a lot about climate adaptation from people who move, in addition to more common approaches using cross-place variation in climate.
@@ -42,10 +48,6 @@ Bleakley)
 
 <!-- ***Quality, contracting, and competition in developing country supply chains*** (with Lauren Falcao
 Bergquist and Meredith Startz) -->
-
-## Publications
-
-Bensch, G., Grimm, M., Huppertz, M., Langbein, J., & Peters, J. (2017). Are promotion programs needed to establish off-grid solar energy markets? Evidence from rural Burkina Faso. *Renewable & Sustainable Energy Reviews, 90*, 1060-1068. doi: [10.1016/j.rser.2017.11.003][bghlp2017]
 
 [jmp]: ../files/max_huppertz_jmp.pdf
 [jmp_blog]: https://blogs.worldbank.org/impactevaluations/sacking-sales-staff-how-firms-poor-countries-deal-extreme-weather-guest-post-max
